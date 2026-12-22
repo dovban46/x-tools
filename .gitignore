@@ -1,0 +1,15 @@
+.env
+secrets/
+data/*.json
+__pycache__/
+data/tg-latest.md
+
+# Local only: this repository is public
+focus history/
+CLAUDE.md
+HANDOFF.md
+ДЕ-ЩО-ЛЕЖИТЬ.md
+profile/
+assets/
+post/
+data/
